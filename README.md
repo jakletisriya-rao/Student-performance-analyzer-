@@ -61,8 +61,4 @@ Want to improve this project? Follow these steps:
 
 ---
 
-## 🔗 Connect with Me  
-👤 **Ashwin Sharma**  
-📌 GitHub: [@AshwinSharma-git](https://github.com/AshwinSharma-git)  
 
-🌟 Star this repo if you find it useful! 😊✨  
